@@ -15,7 +15,7 @@
     media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/thaislauriano31/thaislauriano31/output/github-contribution-grid-snake.svg"
   />
-  <img]
+  <img
     src="https://raw.githubusercontent.com/thaislauriano31/thaislauriano31/output/github-contribution-grid-snake.svg"
   />
 </picture>

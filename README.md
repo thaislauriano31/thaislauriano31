@@ -6,7 +6,19 @@
   </a>  </p>
 
 
-![Animação da cobrinha](https://raw.githubusercontent.com/thaislauriano31/thaislauriano31/output/github-contribution-grid-snake.svg)
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/thaislauriano31/thaislauriano31/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/thaislauriano31/thaislauriano31/output/github-contribution-grid-snake.svg"
+  />
+  <img]
+    src="https://raw.githubusercontent.com/thaislauriano31/thaislauriano31/output/github-contribution-grid-snake.svg"
+  />
+</picture>
 <!--
 **thaislauriano31/thaislauriano31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

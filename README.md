@@ -5,6 +5,8 @@
     <img align="top" height="25" width="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg">
   </a>  </p>
 
+
+![Animação da cobrinha](https://raw.githubusercontent.com/thaislauriano31/thaislauriano31/output/github-contribution-grid-snake.svg)
 <!--
 **thaislauriano31/thaislauriano31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

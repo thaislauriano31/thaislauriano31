@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi!👋 I'm Thaís Lauriano
+
+<p>I'm a MSc student at the <strong><a href="http://caed.icmc.usp.br/">Laboratory for Computing Applied to Education and Advanced Social Technology (CAEd)</a></strong>, researching the assessment of LLMs and AI agents in education (intelligent tutors), covering behavior, efficiency and learning impact. I'm also a Software Engineer and a proud dog and plant mom, trying to grow some food in my free time. 🐕🪴</p>
+<p>Find me in <a href="https://www.linkedin.com/in/thaislauriano/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a></p>
 
 <!--
 **thaislauriano31/thaislauriano31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -11,6 +14,5 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 😄 Pronouns: ela/dela (she/her)
 -->
